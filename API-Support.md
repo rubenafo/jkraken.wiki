@@ -1,4 +1,3 @@
-# API Support   
 Current status of Kraken API support.
 
 * Public Market API
