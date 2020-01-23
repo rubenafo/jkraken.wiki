@@ -7,7 +7,7 @@ Current status of Kraken API support.
    * Get ticker information :heavy_check_mark:
    * Get OHLC data :heavy_check_mark:
    * Get order book :heavy_check_mark:
-   * Get recent trades
+   * Get recent trades :heavy_check_mark:
    * Get recent spread data
    
 * Private User Data
