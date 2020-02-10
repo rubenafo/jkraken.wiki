@@ -27,7 +27,7 @@ Current status of Kraken API support.
    * Get export report
    * Remove export report
 * Private User Trading
-   * Add standard order
+   * Add standard order :heavy_check_mark:
    * Cancel open order
 * Private User Funding
 
