@@ -1,6 +1,6 @@
 ## JKraken config file
 Jkraken requires a config file to be specified at start time.   
-The config file contains the different parameters the server uses to run.  
+The config file contains the different parameters the server uses to run
 Example:
 <pre>
 # Private, do not publish your keys!
