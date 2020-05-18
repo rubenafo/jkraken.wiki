@@ -1,5 +1,5 @@
 ## JKraken config file
-Jkraken requires a config file to be specified at start time.   
+Jkraken requires a plain-text properties file to be specified at start time.   
 The config file contains the different parameters the server uses to run
 Example:
 <pre>
@@ -17,7 +17,12 @@ debug_messages=false # printo to stdut all incoming messages from Kraken Exchang
 </pre>
 
 ### Running from source
-The main class is located under jk.app package: jk\app\JKrakenApp.java
-
-
-
+The main class is located under jk.app package: jk\app\JKrakenApp.java  
+If you run from IntelliJ, under Run -> Edit Configurations -> VM options:
+```
+-DconfigFile=_path_to_your_config_file_
+```
+If you don't specify any config file the JKraken server won't start:  
+```
+jk.app.JKrakenApp: Missing configFile parameter (-DconfigFile=<path_to_config_file>
+```
