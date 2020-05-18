@@ -13,7 +13,7 @@ private_ws=beta-ws-auth.kraken.com
 
 subscribe=true   # subscribe to private channels on start, default=false
 connect_on_start=false # connect to Kraken Exchange on start, default=true
-debug_messages=false # printo to stdut all incoming messages from Kraken Exchange, default=true        
+debug_messages=false # print to stdout all incoming messages from Kraken websocket, default=true        
 </pre>
 
 ### Running from source
