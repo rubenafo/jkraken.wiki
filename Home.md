@@ -1,5 +1,5 @@
 ### Running from source
-Coming soon!
+The main class is located under jk.app package: jk\app\JKrakenApp.java
 
 
 
