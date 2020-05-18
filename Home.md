@@ -4,8 +4,8 @@ The config file contains the different parameters the server uses to run
 Example:
 <pre>
 # Private, do not publish your keys!
-api<=4381f74e-98cf-11ea-bb37-0242ac130002
-papi=a4cc312c-98cf-11ea-bb37-0242ac130002
+api=4381f74e-98cf-11ea-bb37-0242ac130002
+papi=a4cc312c-98cf-11ea-bb37-0242ac177002
 
 # APIs from https://docs.kraken.com/websockets/
 public_ws=beta-ws.kraken.com
